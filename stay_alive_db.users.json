@@ -1,0 +1,118 @@
+[{
+  "_id": {
+    "$oid": "69c138b7767dbb6fccfc4168"
+  },
+  "username": "test_user",
+  "password": "$2b$10$.jnQYWHE3u4i9B9iBjbghuD4AP2zn/8NnXJQ8Xs7THcJYrLSpohWW",
+  "role": "user",
+  "lastCheckIn": {
+    "$date": "2026-03-23T15:00:15.216Z"
+  },
+  "friends": [
+    {
+      "$oid": "69c14a61c36dd506a1cdda0b"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-03-23T12:57:27.321Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-23T15:00:27.104Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c13db8ed31b8e426b71244"
+  },
+  "username": "admin",
+  "password": "$2b$10$D/vJb0HTvaAsPjs/g1ryXOHWa8qn/tURX2NxDknD4Yoz38yBqWttK",
+  "role": "admin",
+  "lastCheckIn": {
+    "$date": "2026-04-01T03:03:50.803Z"
+  },
+  "friends": [
+    {
+      "$oid": "69c14a61c36dd506a1cdda0b"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-03-23T13:18:48.916Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:03:50.804Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c14a61c36dd506a1cdda0b"
+  },
+  "username": "7788",
+  "password": "$2b$10$WNsNWtOry.5SYOLErd5qquxwMhRH5mGnE6Z10eNJViBbM0pTu0fK6",
+  "role": "user",
+  "lastCheckIn": {
+    "$date": "2026-03-23T14:32:52.297Z"
+  },
+  "friends": [
+    {
+      "$oid": "69c13db8ed31b8e426b71244"
+    },
+    {
+      "$oid": "69c138b7767dbb6fccfc4168"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-03-23T14:12:49.448Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-23T15:02:48.175Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c15625ce8cd42e20eb7155"
+  },
+  "username": "5566",
+  "password": "$2b$10$LGiJZBPSSEei0tO3xrYo/..VNbwmHTnEYaW70IFu9NeeSz.coLPxK",
+  "role": "user",
+  "lastCheckIn": {
+    "$date": "2026-04-01T03:36:31.819Z"
+  },
+  "friends": [
+    {
+      "$oid": "69c13db8ed31b8e426b71244"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-03-23T15:03:01.551Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:36:31.820Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c157b7ce8cd42e20eb717e"
+  },
+  "username": "2233",
+  "password": "$2b$10$JFepZK1a47XgHEPB/Oz57eKIANCP.rp4.Xyxisus0iHYKr/mje.q6",
+  "role": "user",
+  "lastCheckIn": {
+    "$date": "2026-03-23T15:09:51.080Z"
+  },
+  "friends": [
+    {
+      "$oid": "69c14a61c36dd506a1cdda0b"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-03-23T15:09:43.996Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-23T15:09:56.971Z"
+  },
+  "__v": 0
+}]

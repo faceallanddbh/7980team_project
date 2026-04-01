@@ -1,0 +1,13 @@
+{
+    "_id": "651a2b3c4d5e6f7a8b9c0d1e", // MongoDB自动生成的唯一ID
+    "username": "zhangsan_alive", // 用户名 (需唯一)
+    "password": "$2b$10$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjGie", // 加密后的密码 (千万不要存明文)
+    "role": "user", // 角色："user"普通用户, "admin"管理员 (满足Role-based加分项)
+    "lastCheckIn": "2026-03-23T08:00:00Z", // 最后一次签到时间 (ISO标准时间格式)
+    "friends": [ // 好友列表 (存放其他用户的 _id)
+        "651a2b3c4d5e6f7a8b9c0d2f",
+        "651a2b3c4d5e6f7a8b9c0d3a"
+    ],
+    "createdAt": "2026-03-20T10:00:00Z", // 账号注册时间
+    "updatedAt": "2026-03-23T08:00:00Z" // 最后更新时间
+}

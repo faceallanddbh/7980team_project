@@ -1,0 +1,6 @@
+{
+    "_id": "752b3c4d5e6f7a8b9c0d1e2f", // MongoDB自动生成的留言ID
+    "content": "今天天气很好，请一定要好好吃早餐，努力活下去！", // 留言内容
+    "authorId": "651a2b3c4d5e6f7a8b9c0d1e", // 留言者的用户ID (关联 users 集合的 _id)
+    "createdAt": "2026-03-22T09:30:00Z" // 留言发布时间
+}
